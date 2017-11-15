@@ -17,7 +17,7 @@
 * * Events - handles a loggedIn event or checks for token in LS
 * * Display - logged in state - user info - progress bar for system activity and login
 
-**Filter Table**
+**Data Table**
 * * Title – String value for table title display
 * * Columns – Object array with column meta information:
 * * id: the column identifier that matches field names in the data object
