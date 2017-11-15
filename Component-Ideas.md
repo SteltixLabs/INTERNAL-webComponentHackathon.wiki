@@ -49,6 +49,7 @@
 * * Menu Choice – Current selected menu option
 * * Dark Theme – Boolean to mark ‘dark’ theme as current (‘light’ is default)
 * * OnChange – Callback function to manage current theme and menu selection (to state)
+* * Can manage global Appstate with events
 
 
 
