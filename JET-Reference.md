@@ -16,7 +16,8 @@
 
 - viewModel.js The ViewModel for the composite where methods publicly available on the composite DOM element and previously defined in the composite metadata are defined. Custom events would also be fired here. See the Nested composite demo for an example of these two features. The ViewModel is also where callback methods called at various stages of the composite component's lifecycle can be defined and custom events can be fired.
 
-    define(['ojs/ojcore', 'text!./overview-card.html', './overview-card', 'text!./overview-card.json', 'css!./overview-card.css', 'ojs/ojcomposite'], function (oj, view, viewModel, metadata) {
+    ```javascript
+define(['ojs/ojcore', 'text!./overview-card.html', './overview-card', 'text!./overview-card.json', 'css!./overview-card.css', 'ojs/ojcomposite'], function (oj, view, viewModel, metadata) {
             oj.Composite.register('overview-card', {
                 view: {inline: view},
                 viewModel: {inline: viewModel},
@@ -24,6 +25,7 @@
             });
         }   
     );
+```
 
 
 
