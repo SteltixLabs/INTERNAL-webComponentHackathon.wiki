@@ -37,13 +37,18 @@
 * * OnCopy – Callback function when select action Copy was used
 
 **Form Builder**
-
+* A component that can create an HTML form from a JSON object
+* callback to handle the data submitted
 
 **List to Edit Details**
+* combine the Data-Table and Form Builder to a find / edit UI pattern
 
-
-**Navigation / Theme Manager**
-
+**Navigation / Appplication Manager**
+* Application bar title, branding and menu access. Also, theme toggle is managed here.
+* * Open Menu – Boolean to toggle menu display
+* * Menu Choice – Current selected menu option
+* * Dark Theme – Boolean to mark ‘dark’ theme as current (‘light’ is default)
+* * OnChange – Callback function to manage current theme and menu selection (to state)
 
 
 
