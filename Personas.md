@@ -1,6 +1,9 @@
-Personas
+Personas - (10 teams) - making information visible and useful
 
-Warehouse Manager - 
+Public Transport User - 
+
+
+Small Shop Owner - 
 
 
 Shop Floor Manager - 
@@ -9,4 +12,7 @@ Shop Floor Manager -
 Sales Manager - 
 
 
-Financial Director - 
+
+
+
+
