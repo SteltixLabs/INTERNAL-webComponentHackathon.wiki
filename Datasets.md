@@ -1,1 +1,9 @@
-Datasets
+Some interesting public APIs
+
+http://www.flutrack.org/ - realtime flu tracker based on social media posts. 
+
+https://github.com/toddmotto/public-apis - large list of api data sets
+
+https://en.wikipedia.org/wiki/List_of_open_APIs - list of open data
+
+https://github.com/abhishekbanthia/Public-APIs - one more list
