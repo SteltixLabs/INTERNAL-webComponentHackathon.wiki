@@ -11,3 +11,5 @@ https://github.com/abhishekbanthia/Public-APIs - one more list
 https://freepaid.co.za/airtime-api.php - Airtime
 
 https://developer.whereismytransport.com/ - Where is my transport?
+
+https://openweathermap.org/api - Weather information
